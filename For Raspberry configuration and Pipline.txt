@@ -1,0 +1,12 @@
+The README file explains on how things operate and the pipeline is formed.
+
+There are 2 results for the Video
+1) the first one "R1_RsPi" is calibarated on 18 video frames
+2) the Second one "R2_RsPi" is calibrated on 280 video frames
+
+we are using a Raspberry PI 4 model B, with Mobile phone camera acting as the 
+webcam for the system, the video is played on the Laptop screen and then the resulting video
+is displayed on a web browser for the ip webcam. 
+
+the live.py file allows us to use the phone camera by using an IP webcam app and connection to 
+controller
